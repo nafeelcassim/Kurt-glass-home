@@ -12,7 +12,8 @@
     }
   },
   "Hero": {
-    "scrollIndicator": "Découvrir"
+    "scrollIndicator": "Découvrir",
+    "heading": "KURTH Glas und Spiegel AG – le verre rencontre le design."
   },
   "About": {
     "heading": {
@@ -139,12 +140,92 @@
     }
   },
   "GlassSolutionsPage": {
-    "back": "Retour à l'accueil", "catalogueLabel": "Solutions verrières KURTH",
-    "types": { "interior": { "eyebrow": "Intérieur", "title": "le verre intérieur.", "description": "Des solutions verrières individuelles pour l'habitat, les espaces de travail, l'hôtellerie et le commerce, conçues et fabriquées dans notre manufacture." }, "exterior": { "eyebrow": "Extérieur", "title": "le verre extérieur.", "description": "Du verre architectural sûr et durable pour façades, espaces extérieurs et applications structurelles, adapté à chaque projet." } },
-    "products": {
-      "wallCladding": { "category": "murale", "title": "revêtement en verre.", "description": "Des parois arrière en verre de sécurité hygiéniques et durables pour cuisines, salles de bain et espaces publics." }, "switchableGlass": { "category": "mutabilis", "title": "verre commutable.", "description": "Transparence et intimité sur commande grâce à un film à cristaux liquides." }, "allGlassSystems": { "category": "murus", "title": "systèmes tout-verre.", "description": "Des cloisons lumineuses pour les espaces de travail et l'habitat contemporains." }, "mirrors": { "category": "speculum", "title": "miroirs.", "description": "Des miroirs sur mesure pour l'habitat, l'hôtellerie, la mode et la beauté." }, "twoWayMirrors": { "category": "spectabilis", "title": "miroirs sans tain.", "description": "Un écran TV et un miroir élégant réunis dans une solution raffinée." }, "antiReflectiveGlass": { "category": "luxar", "title": "verre anti-reflet.", "description": "Un verre à revêtement magnetron offrant une vue sans reflets sur l'art et les produits." }, "curvedGlass": { "category": "arcus", "title": "verre courbé.", "description": "Du verre de sécurité courbé pour des formes individuelles en architecture et intérieur." }, "glassFloors": { "category": "pavimentum", "title": "sols en verre.", "description": "Des sols en verre antidérapants et porteurs pour les espaces intérieurs et extérieurs." }, "facadeGlazing": { "category": "Architecture", "title": "vitrage de façade.", "description": "Des vitrages sur mesure associant lumière, protection et identité architecturale." }, "safetyGlass": { "category": "ESG & VSG", "title": "verre de sécurité.", "description": "Du verre trempé et feuilleté pour une résistance accrue aux chocs et une meilleure protection." }, "balustrades": { "category": "Espace extérieur", "title": "garde-corps & auvents.", "description": "Des éléments de sécurité transparents pour terrasses, balcons et entrées." }, "outdoorKitchen": { "category": "Outdoor Living", "title": "cuisine extérieure.", "description": "Des cuisines en verre sur mesure pour jardins, terrasses et balcons : durables et hygiéniques." }, "curvedArchitecture": { "category": "arcus", "title": "verre courbé architectural.", "description": "Du verre de sécurité courbé pour des façades expressives et des formes exigeantes." }
+    "back": "Retour à l'accueil",
+    "catalogueLabel": "Solutions verrières KURTH",
+    "types": {
+      "interior": {
+        "eyebrow": "Intérieur",
+        "title": "le verre intérieur.",
+        "description": "Des solutions verrières individuelles pour l'habitat, les espaces de travail, l'hôtellerie et le commerce, conçues et fabriquées dans notre manufacture."
+      },
+      "exterior": {
+        "eyebrow": "Extérieur",
+        "title": "le verre extérieur.",
+        "description": "Du verre architectural sûr et durable pour façades, espaces extérieurs et applications structurelles, adapté à chaque projet."
+      }
     },
-    "consultation": { "eyebrow": "Votre projet commence ici", "title": "Traduisons votre idée en verre.", "cta": "Réserver un conseil" }
+    "products": {
+      "wallCladding": {
+        "category": "murale",
+        "title": "revêtement en verre.",
+        "description": "Des parois arrière en verre de sécurité hygiéniques et durables pour cuisines, salles de bain et espaces publics."
+      },
+      "switchableGlass": {
+        "category": "mutabilis",
+        "title": "verre commutable.",
+        "description": "Transparence et intimité sur commande grâce à un film à cristaux liquides."
+      },
+      "allGlassSystems": {
+        "category": "murus",
+        "title": "systèmes tout-verre.",
+        "description": "Des cloisons lumineuses pour les espaces de travail et l'habitat contemporains."
+      },
+      "mirrors": {
+        "category": "speculum",
+        "title": "miroirs.",
+        "description": "Des miroirs sur mesure pour l'habitat, l'hôtellerie, la mode et la beauté."
+      },
+      "twoWayMirrors": {
+        "category": "spectabilis",
+        "title": "miroirs sans tain.",
+        "description": "Un écran TV et un miroir élégant réunis dans une solution raffinée."
+      },
+      "antiReflectiveGlass": {
+        "category": "luxar",
+        "title": "verre anti-reflet.",
+        "description": "Un verre à revêtement magnetron offrant une vue sans reflets sur l'art et les produits."
+      },
+      "curvedGlass": {
+        "category": "arcus",
+        "title": "verre courbé.",
+        "description": "Du verre de sécurité courbé pour des formes individuelles en architecture et intérieur."
+      },
+      "glassFloors": {
+        "category": "pavimentum",
+        "title": "sols en verre.",
+        "description": "Des sols en verre antidérapants et porteurs pour les espaces intérieurs et extérieurs."
+      },
+      "facadeGlazing": {
+        "category": "Architecture",
+        "title": "vitrage de façade.",
+        "description": "Des vitrages sur mesure associant lumière, protection et identité architecturale."
+      },
+      "safetyGlass": {
+        "category": "ESG & VSG",
+        "title": "verre de sécurité.",
+        "description": "Du verre trempé et feuilleté pour une résistance accrue aux chocs et une meilleure protection."
+      },
+      "balustrades": {
+        "category": "Espace extérieur",
+        "title": "garde-corps & auvents.",
+        "description": "Des éléments de sécurité transparents pour terrasses, balcons et entrées."
+      },
+      "outdoorKitchen": {
+        "category": "Outdoor Living",
+        "title": "cuisine extérieure.",
+        "description": "Des cuisines en verre sur mesure pour jardins, terrasses et balcons : durables et hygiéniques."
+      },
+      "curvedArchitecture": {
+        "category": "arcus",
+        "title": "verre courbé architectural.",
+        "description": "Du verre de sécurité courbé pour des façades expressives et des formes exigeantes."
+      }
+    },
+    "consultation": {
+      "eyebrow": "Votre projet commence ici",
+      "title": "Traduisons votre idée en verre.",
+      "cta": "Réserver un conseil"
+    }
   },
   "ManufactoryPage": {
     "hero": {
@@ -333,7 +414,7 @@
   },
   "FaqPage": {
     "meta": {
-      "title": "FAQ – Verre, miroirs, douches & cloisons | KURTH Glas",
+      "title": "FAQ – Verre, miroirs, douches & cloisons",
       "description": "Réponses sur KURTH Glas und Spiegel AG : douches en verre, cloisons tout verre, pare-vent, miroirs et crédences de cuisine sur mesure, verre de sécurité (ESG/VSG) et transformation du verre à Zuchwil et Faoug."
     },
     "hero": {
@@ -626,6 +707,23 @@
       "title": "Une question reste ouverte ?",
       "description": "Nos spécialistes à Zuchwil et Faoug vous conseillent volontiers personnellement.",
       "cta": "Réserver un rendez-vous"
+    }
+  },
+  "Metadata": {
+    "tagline": "le verre rencontre le design.",
+    "title": "Solutions en verre sur mesure de Suisse",
+    "description": "KURTH Glas und Spiegel AG – transformation du verre et solutions verrières sur mesure à Zuchwil et Faoug, Suisse : douches en verre, cloisons tout verre, miroirs, crédences de cuisine, verre de sécurité et verre bombé.",
+    "interior": {
+      "title": "Verre pour l'intérieur – douches, cloisons, miroirs & crédences",
+      "description": "Des solutions verrières individuelles pour l'habitat, les bureaux, l'hôtellerie et le commerce : douches en verre, cloisons tout verre, verre commutable, miroirs, crédences et sols en verre – fabriqués dans notre manufacture de Zuchwil."
+    },
+    "exterior": {
+      "title": "Verre pour l'extérieur – façades, garde-corps & verre de sécurité",
+      "description": "Verre architectural sûr et résistant pour façades, garde-corps, marquises, cuisines d'extérieur et structures bombées – verre trempé et feuilleté sur mesure par KURTH Glas."
+    },
+    "manufactory": {
+      "title": "Manufacture – découpe, CNC, jet d'eau & trempe du verre",
+      "description": "Huit procédés de fabrication d'une seule source : découpe du verre, façonnage des chants, découpe au jet d'eau, usinage CNC, impression numérique céramique, trempe, verre bombé et laquage à Zuchwil, Suisse."
     }
   }
 }

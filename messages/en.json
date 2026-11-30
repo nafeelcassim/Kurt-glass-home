@@ -12,7 +12,8 @@
     }
   },
   "Hero": {
-    "scrollIndicator": "Discover"
+    "scrollIndicator": "Discover",
+    "heading": "KURTH Glas und Spiegel AG – glass meets design."
   },
   "About": {
     "heading": {
@@ -139,12 +140,92 @@
     }
   },
   "GlassSolutionsPage": {
-    "back": "Back to home", "catalogueLabel": "KURTH Glass Solutions",
-    "types": { "interior": { "eyebrow": "Interior", "title": "glass for interiors.", "description": "Individual glass solutions for homes, workplaces, hospitality and retail—precisely designed and made in our own manufactory." }, "exterior": { "eyebrow": "Exterior", "title": "glass for exteriors.", "description": "Safe, resilient architectural glass for façades, outdoor spaces and structural applications—tailored to each project." } },
-    "products": {
-      "wallCladding": { "category": "murale", "title": "glass cladding.", "description": "Hygienic, durable safety-glass back walls for kitchens, bathrooms, living spaces and public interiors." }, "switchableGlass": { "category": "mutabilis", "title": "switchable glass.", "description": "Transparency and privacy at the touch of a button, using liquid-crystal film for flexible spaces." }, "allGlassSystems": { "category": "murus", "title": "all-glass systems.", "description": "Light-filled partitions for contemporary workspaces and homes." }, "mirrors": { "category": "speculum", "title": "mirrors.", "description": "Made-to-measure mirrors for homes, hospitality, fashion and beauty." }, "twoWayMirrors": { "category": "spectabilis", "title": "two-way mirrors.", "description": "A TV screen and elegant mirror combined in one optically refined solution." }, "antiReflectiveGlass": { "category": "luxar", "title": "anti-reflective glass.", "description": "Magnetron-coated glass that creates a reflection-free view of art, images and products." }, "curvedGlass": { "category": "arcus", "title": "curved glass.", "description": "Cylindrically curved safety glass for individual forms in architecture and interiors." }, "glassFloors": { "category": "pavimentum", "title": "glass floors.", "description": "Slip-resistant, load-bearing glass floors for interior and exterior spaces." }, "facadeGlazing": { "category": "Architecture", "title": "façade glazing.", "description": "Made-to-measure glazing that combines light, protection and a clear building identity." }, "safetyGlass": { "category": "ESG & VSG", "title": "safety glass.", "description": "Thermally toughened and laminated glass for improved impact resistance and protection." }, "balustrades": { "category": "Outdoor space", "title": "balustrades & canopies.", "description": "Transparent safety elements for terraces, balconies and entrance areas." }, "outdoorKitchen": { "category": "Outdoor Living", "title": "outdoor kitchen.", "description": "Made-to-measure glass kitchens for gardens, terraces and balconies—durable, hygienic and individual." }, "curvedArchitecture": { "category": "arcus", "title": "curved architectural glass.", "description": "Curved safety glass for expressive façades and demanding construction forms." }
+    "back": "Back to home",
+    "catalogueLabel": "KURTH Glass Solutions",
+    "types": {
+      "interior": {
+        "eyebrow": "Interior",
+        "title": "glass for interiors.",
+        "description": "Individual glass solutions for homes, workplaces, hospitality and retail—precisely designed and made in our own manufactory."
+      },
+      "exterior": {
+        "eyebrow": "Exterior",
+        "title": "glass for exteriors.",
+        "description": "Safe, resilient architectural glass for façades, outdoor spaces and structural applications—tailored to each project."
+      }
     },
-    "consultation": { "eyebrow": "Your project starts here", "title": "Let us translate your idea into glass.", "cta": "Book a consultation" }
+    "products": {
+      "wallCladding": {
+        "category": "murale",
+        "title": "glass cladding.",
+        "description": "Hygienic, durable safety-glass back walls for kitchens, bathrooms, living spaces and public interiors."
+      },
+      "switchableGlass": {
+        "category": "mutabilis",
+        "title": "switchable glass.",
+        "description": "Transparency and privacy at the touch of a button, using liquid-crystal film for flexible spaces."
+      },
+      "allGlassSystems": {
+        "category": "murus",
+        "title": "all-glass systems.",
+        "description": "Light-filled partitions for contemporary workspaces and homes."
+      },
+      "mirrors": {
+        "category": "speculum",
+        "title": "mirrors.",
+        "description": "Made-to-measure mirrors for homes, hospitality, fashion and beauty."
+      },
+      "twoWayMirrors": {
+        "category": "spectabilis",
+        "title": "two-way mirrors.",
+        "description": "A TV screen and elegant mirror combined in one optically refined solution."
+      },
+      "antiReflectiveGlass": {
+        "category": "luxar",
+        "title": "anti-reflective glass.",
+        "description": "Magnetron-coated glass that creates a reflection-free view of art, images and products."
+      },
+      "curvedGlass": {
+        "category": "arcus",
+        "title": "curved glass.",
+        "description": "Cylindrically curved safety glass for individual forms in architecture and interiors."
+      },
+      "glassFloors": {
+        "category": "pavimentum",
+        "title": "glass floors.",
+        "description": "Slip-resistant, load-bearing glass floors for interior and exterior spaces."
+      },
+      "facadeGlazing": {
+        "category": "Architecture",
+        "title": "façade glazing.",
+        "description": "Made-to-measure glazing that combines light, protection and a clear building identity."
+      },
+      "safetyGlass": {
+        "category": "ESG & VSG",
+        "title": "safety glass.",
+        "description": "Thermally toughened and laminated glass for improved impact resistance and protection."
+      },
+      "balustrades": {
+        "category": "Outdoor space",
+        "title": "balustrades & canopies.",
+        "description": "Transparent safety elements for terraces, balconies and entrance areas."
+      },
+      "outdoorKitchen": {
+        "category": "Outdoor Living",
+        "title": "outdoor kitchen.",
+        "description": "Made-to-measure glass kitchens for gardens, terraces and balconies—durable, hygienic and individual."
+      },
+      "curvedArchitecture": {
+        "category": "arcus",
+        "title": "curved architectural glass.",
+        "description": "Curved safety glass for expressive façades and demanding construction forms."
+      }
+    },
+    "consultation": {
+      "eyebrow": "Your project starts here",
+      "title": "Let us translate your idea into glass.",
+      "cta": "Book a consultation"
+    }
   },
   "ManufactoryPage": {
     "hero": {
@@ -333,7 +414,7 @@
   },
   "FaqPage": {
     "meta": {
-      "title": "FAQ – Glass, mirrors, showers & partitions | KURTH Glas",
+      "title": "FAQ – Glass, mirrors, showers & partitions",
       "description": "Answers about KURTH Glas und Spiegel AG: made-to-measure glass showers, glass partitions, windbreaks, mirrors and kitchen splashbacks, safety glass (ESG/VSG) and glass processing in Zuchwil and Faoug."
     },
     "hero": {
@@ -626,6 +707,23 @@
       "title": "Still have a question?",
       "description": "Our specialists in Zuchwil and Faoug are happy to advise you personally.",
       "cta": "Book a consultation"
+    }
+  },
+  "Metadata": {
+    "tagline": "glass meets design.",
+    "title": "Made-to-measure glass solutions from Switzerland",
+    "description": "KURTH Glas und Spiegel AG – glass processing and made-to-measure glass solutions from Zuchwil and Faoug, Switzerland: glass showers, frameless partitions, mirrors, kitchen splashbacks, safety glass and curved glass.",
+    "interior": {
+      "title": "Glass for interiors – showers, partitions, mirrors & splashbacks",
+      "description": "Individual glass solutions for homes, workplaces, hospitality and retail: glass showers, frameless partitions, switchable glass, mirrors, kitchen splashbacks and glass floors – made in our manufactory in Zuchwil."
+    },
+    "exterior": {
+      "title": "Glass for exteriors – façades, balustrades & safety glass",
+      "description": "Safe, resilient architectural glass for façades, balustrades, canopies, outdoor kitchens and curved structures – made-to-measure toughened and laminated safety glass by KURTH Glas."
+    },
+    "manufactory": {
+      "title": "Manufactory – glass cutting, CNC, waterjet & tempering",
+      "description": "Eight manufacturing processes from one source: glass cutting, edge processing, waterjet cutting, CNC glass processing, ceramic digital printing, tempering, curved glass and glass painting in Zuchwil, Switzerland."
     }
   }
 }
