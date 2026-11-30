@@ -3,7 +3,7 @@ import { Link as LocaleLink } from "@/i18n/navigation"
 import { ArrowUpRight, Instagram, Linkedin } from "lucide-react"
 import { getTranslations } from "next-intl/server"
 import { fonts, fontHeading } from "@/lib/fonts"
-import { BOOKING_URL, SHOP_URL } from "@/lib/site"
+import { BOOKING_URL, INSTAGRAM_URL, LINKEDIN_URL, SHOP_URL } from "@/lib/site"
 import { FooterAnimation } from "@/components/section-animations"
 
 const manufacturingKeys = ["glaszuschnitt", "kantenbearbeitung", "wasserstrahlschneiden", "glasbearbeitung", "keramikdigitaldruck", "vorspannanlage", "bogenglas", "lackiererei"]
@@ -141,7 +141,7 @@ export async function Footer() {
             </h4>
             <div className="space-y-3">
               <Link
-                href="https://www.instagram.com/kurthglas"
+                href={INSTAGRAM_URL}
                 target="_blank"
                 rel="noreferrer"
                 className="group flex items-center justify-between border-b border-white/10 pb-3 text-white/60 transition-colors duration-300 hover:text-white"
@@ -153,7 +153,7 @@ export async function Footer() {
                 <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </Link>
               <Link
-                href="https://www.linkedin.com/company/kurthglas?originalSubdomain=ch"
+                href={LINKEDIN_URL}
                 target="_blank"
                 rel="noreferrer"
                 className="group flex items-center justify-between border-b border-white/10 pb-3 text-white/60 transition-colors duration-300 hover:text-white"

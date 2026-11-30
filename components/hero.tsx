@@ -23,7 +23,7 @@ export function Hero() {
   const containerRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const titleRef = useRef<HTMLHeadingElement>(null);
-  const taglineRef = useRef<HTMLParagraphElement>(null);
+  const taglineRef = useRef<HTMLHeadingElement>(null);
   const scrollIndicatorRef = useRef<HTMLDivElement>(null);
 
   // Only fetch/autoplay the heavy background video once past hydration, and only
@@ -142,16 +142,17 @@ export function Hero() {
       <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
         <div ref={titleRef} className="flex flex-col items-center">
           {/* Tagline image */}
-          <div ref={taglineRef}>
+          <h1 ref={taglineRef}>
+            <span className="sr-only">{t("heading")}</span>
             <Image
               src="/wording.png"
-              alt="glas trifft design."
+              alt=""
               width={1024}
               height={900}
               className="w-32 sm:w-40 md:w-52 lg:w-64 xl:w-72 h-auto invert opacity-90"
               priority
             />
-          </div>
+          </h1>
         </div>
       </div>
 

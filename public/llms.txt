@@ -1,0 +1,25 @@
+# KURTH Glas und Spiegel AG
+
+> Owner-managed Swiss glass manufacturer and processor ("glas trifft design" / glass meets design) with production sites in Zuchwil (SO) and Faoug (VD), Switzerland. KURTH designs, processes and installs made-to-measure glass for interiors and architecture: glass showers, frameless glass partitions, mirrors, kitchen splashbacks, switchable glass, two-way mirrors, anti-reflective glass, curved glass, glass floors, façade glazing, balustrades and toughened/laminated safety glass (ESG/VSG).
+
+The website is available in German (default), English and French. Every page exists in all three languages under /de, /en and /fr.
+
+## Pages
+
+- [Home](https://www.kurth-glas.ch/en): Company overview, top products, services, locations ([de](https://www.kurth-glas.ch/de), [fr](https://www.kurth-glas.ch/fr))
+- [Glass for interiors](https://www.kurth-glas.ch/en/glass-solutions/interior): Showers, partitions, mirrors, splashbacks, switchable glass, glass floors ([de](https://www.kurth-glas.ch/de/glass-solutions/interior), [fr](https://www.kurth-glas.ch/fr/glass-solutions/interior))
+- [Glass for exteriors](https://www.kurth-glas.ch/en/glass-solutions/exterior): Façade glazing, safety glass, balustrades and canopies, outdoor kitchens, curved architectural glass ([de](https://www.kurth-glas.ch/de/glass-solutions/exterior), [fr](https://www.kurth-glas.ch/fr/glass-solutions/exterior))
+- [Manufactory](https://www.kurth-glas.ch/en/manufatory): The eight in-house processes — glass cutting, edge processing, waterjet cutting, CNC glass processing, ceramic digital printing, glass tempering, curved glass, glass painting ([de](https://www.kurth-glas.ch/de/manufatory), [fr](https://www.kurth-glas.ch/fr/manufatory))
+- [FAQ](https://www.kurth-glas.ch/en/faq): Answers about products, glass types, projects, ordering and installation ([de](https://www.kurth-glas.ch/de/faq), [fr](https://www.kurth-glas.ch/fr/faq))
+
+## Contact
+
+- Zuchwil (head office): Grubenweg 2, 4528 Zuchwil, Switzerland — +41 32 685 55 75 — info@kurth-glas.ch
+- Faoug: Route de Morat 6, 1595 Faoug, Switzerland — +41 26 670 41 80 — matthias.flach@kurth-glas.ch
+- Opening hours (Zuchwil): Monday–Thursday 07:10–12:00 and 13:30–17:30, Friday 07:10–12:00 and 13:30–16:30
+
+## Optional
+
+- [Online shop](https://shop.kurth-glas.ch): Configure and order glass online
+- [Instagram](https://www.instagram.com/kurthglas)
+- [LinkedIn](https://www.linkedin.com/company/kurthglas)

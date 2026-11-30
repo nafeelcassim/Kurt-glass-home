@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server"
 import { Header } from "@/components/header"
 import { Hero } from "@/components/hero"
 import { Products } from "@/components/products"
@@ -9,7 +10,8 @@ import { Showrooms } from "@/components/showrooms"
 import { Footer } from "@/components/footer"
 import { SmoothScroll } from "@/components/smooth-scroll"
 
-export default function Home() {
+export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale((await params).locale)
   return (
     <SmoothScroll>
       <Header />

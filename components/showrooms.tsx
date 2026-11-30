@@ -8,30 +8,10 @@ import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { MapPin, Phone, Mail, Navigation } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { fonts, fontHeading } from "@/lib/fonts"
+import { LOCATIONS } from "@/lib/site"
 
 // Register both plugins
 gsap.registerPlugin(useGSAP, ScrollTrigger)
-
-const showrooms = [
-  {
-    location: "Zuchwil",
-    addressLines: ["Grubenweg 2", "4528 Zuchwil"],
-    phone: "+41 32 685 55 75",
-    email: "info@kurth-glas.ch",
-    routeUrl: "https://maps.google.com/?q=Grubenweg+2+4528+Zuchwil",
-    image: "/media/_DSC0869.jpg",
-    imageAlt: "Factory and location in Zuchwil",
-  },
-  {
-    location: "Faoug",
-    addressLines: ["Route de Morat 6", "1595 Faoug"],
-    phone: "+41 26 670 41 80",
-    email: "matthias.flach@kurth-glas.ch",
-    routeUrl: "https://maps.google.com/?q=Route+de+Morat+6+1595+Faoug",
-    image: "/media/_DSC0745.jpg",
-    imageAlt: "Factory and location in Faoug",
-  },
-]
 
 export function Showrooms() {
   const t = useTranslations("Showrooms")
@@ -119,7 +99,7 @@ export function Showrooms() {
           ref={cardsRef}
           className="max-w-6xl mx-auto grid gap-6 md:grid-cols-2"
         >
-          {showrooms.map((showroom) => (
+          {LOCATIONS.map((showroom) => (
             <article
               key={showroom.location}
               className="showroom-card group rounded-3xl border border-white/15 bg-linear-to-b from-white/9 to-white/3 p-8 md:p-10 backdrop-blur-sm transition-all duration-500 hover:-translate-y-1 hover:border-white/30"
@@ -146,9 +126,8 @@ export function Showrooms() {
                 <div className={`flex items-start gap-4 ${fonts.lg} text-white/85`}>
                   <MapPin className="w-5 h-5 shrink-0 mt-0.5 text-foreground" />
                   <address className="not-italic leading-relaxed">
-                    {showroom.addressLines.map((line) => (
-                      <div key={line}>{line}</div>
-                    ))}
+                    <div>{showroom.street}</div>
+                    <div>{showroom.postalCode} {showroom.location}</div>
                   </address>
                 </div>
 

@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
-import { getTranslations } from "next-intl/server"
+import { getTranslations, setRequestLocale } from "next-intl/server"
+import { pageMetadata } from "@/lib/seo"
 import { ArrowUpRight, Plus } from "lucide-react"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
@@ -13,11 +14,13 @@ type FaqCategory = { id: string; title: string; items: FaqItem[] }
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: "FaqPage" })
-  return { title: t("meta.title"), description: t("meta.description") }
+  return pageMetadata(locale, "/faq", t("meta.title"), t("meta.description"))
 }
 
-export default async function FaqPage() {
-  const t = await getTranslations("FaqPage")
+export default async function FaqPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params
+  setRequestLocale(locale)
+  const t = await getTranslations({ locale, namespace: "FaqPage" })
   const categories = t.raw("categories") as FaqCategory[]
 
   // FAQPage structured data: lets search engines and AI assistants read every Q&A directly.

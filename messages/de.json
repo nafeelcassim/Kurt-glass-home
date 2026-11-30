@@ -12,7 +12,8 @@
     }
   },
   "Hero": {
-    "scrollIndicator": "Entdecken"
+    "scrollIndicator": "Entdecken",
+    "heading": "KURTH Glas und Spiegel AG – glas trifft design."
   },
   "About": {
     "heading": {
@@ -142,25 +143,89 @@
     "back": "Zur Startseite",
     "catalogueLabel": "KURTH Glaslösungen",
     "types": {
-      "interior": { "eyebrow": "Innenbereich", "title": "glas für innenräume.", "description": "Individuelle Glaslösungen für Wohnräume, Arbeitswelten, Hotellerie und Retail – präzise geplant und in der eigenen Manufaktur gefertigt." },
-      "exterior": { "eyebrow": "Aussenbereich", "title": "glas für aussenräume.", "description": "Sicheres, beständiges Architekturglas für Fassaden, Aussenräume und tragende Anwendungen – auf jedes Bauvorhaben abgestimmt." }
+      "interior": {
+        "eyebrow": "Innenbereich",
+        "title": "glas für innenräume.",
+        "description": "Individuelle Glaslösungen für Wohnräume, Arbeitswelten, Hotellerie und Retail – präzise geplant und in der eigenen Manufaktur gefertigt."
+      },
+      "exterior": {
+        "eyebrow": "Aussenbereich",
+        "title": "glas für aussenräume.",
+        "description": "Sicheres, beständiges Architekturglas für Fassaden, Aussenräume und tragende Anwendungen – auf jedes Bauvorhaben abgestimmt."
+      }
     },
     "products": {
-      "wallCladding": { "category": "murale", "title": "glasverkleidung.", "description": "Hygienische, langlebige Sicherheitsglas-Rückwände für Küche, Bad, Wohnen und öffentliche Räume." },
-      "switchableGlass": { "category": "mutabilis", "title": "schaltbares glas.", "description": "Transparenz und Privatsphäre auf Knopfdruck – mit Flüssigkristallfilm für flexible Räume." },
-      "allGlassSystems": { "category": "murus", "title": "ganzglas-system.", "description": "Lichtdurchflutete Trennwände für moderne Arbeits- und Wohnwelten." },
-      "mirrors": { "category": "speculum", "title": "spiegel.", "description": "Massgefertigte Spiegel für Zuhause, Hotellerie, Mode und Beauty." },
-      "twoWayMirrors": { "category": "spectabilis", "title": "spionspiegel.", "description": "TV-Bildschirm und eleganter Spiegel in einer optisch hochwertigen Lösung." },
-      "antiReflectiveGlass": { "category": "luxar", "title": "entspiegeltes glas.", "description": "Magnetronbeschichtetes Glas für eine reflexfreie Sicht auf Kunst, Bilder und Produkte." },
-      "curvedGlass": { "category": "arcus", "title": "bogenglas.", "description": "Zylindrisch gebogenes Sicherheitsglas für individuelle Formen in Architektur und Innenausbau." },
-      "glassFloors": { "category": "pavimentum", "title": "glasböden.", "description": "Rutschhemmende, tragfähige Glasböden für Innen- und Aussenbereiche." },
-      "facadeGlazing": { "category": "Architektur", "title": "fassadenverglasung.", "description": "Massgefertigte Verglasungen, die Licht, Schutz und eine klare Gebäudeidentität verbinden." },
-      "safetyGlass": { "category": "ESG & VSG", "title": "sicherheitsglas.", "description": "Thermisch vorgespanntes und laminiertes Glas für erhöhte Schlagfestigkeit und Schutz." },
-      "balustrades": { "category": "Aussenraum", "title": "brüstungen & vordächer.", "description": "Transparente Sicherheitselemente für Terrassen, Balkone und Eingangsbereiche." },
-      "outdoorKitchen": { "category": "Outdoor Living", "title": "outdoor kitchen.", "description": "Massgefertigte Glasküchen für Garten, Terrasse und Balkon – robust, hygienisch und individuell." },
-      "curvedArchitecture": { "category": "arcus", "title": "bogenglas für architektur.", "description": "Gebogenes Sicherheitsglas für markante Fassaden und anspruchsvolle Bauformen." }
+      "wallCladding": {
+        "category": "murale",
+        "title": "glasverkleidung.",
+        "description": "Hygienische, langlebige Sicherheitsglas-Rückwände für Küche, Bad, Wohnen und öffentliche Räume."
+      },
+      "switchableGlass": {
+        "category": "mutabilis",
+        "title": "schaltbares glas.",
+        "description": "Transparenz und Privatsphäre auf Knopfdruck – mit Flüssigkristallfilm für flexible Räume."
+      },
+      "allGlassSystems": {
+        "category": "murus",
+        "title": "ganzglas-system.",
+        "description": "Lichtdurchflutete Trennwände für moderne Arbeits- und Wohnwelten."
+      },
+      "mirrors": {
+        "category": "speculum",
+        "title": "spiegel.",
+        "description": "Massgefertigte Spiegel für Zuhause, Hotellerie, Mode und Beauty."
+      },
+      "twoWayMirrors": {
+        "category": "spectabilis",
+        "title": "spionspiegel.",
+        "description": "TV-Bildschirm und eleganter Spiegel in einer optisch hochwertigen Lösung."
+      },
+      "antiReflectiveGlass": {
+        "category": "luxar",
+        "title": "entspiegeltes glas.",
+        "description": "Magnetronbeschichtetes Glas für eine reflexfreie Sicht auf Kunst, Bilder und Produkte."
+      },
+      "curvedGlass": {
+        "category": "arcus",
+        "title": "bogenglas.",
+        "description": "Zylindrisch gebogenes Sicherheitsglas für individuelle Formen in Architektur und Innenausbau."
+      },
+      "glassFloors": {
+        "category": "pavimentum",
+        "title": "glasböden.",
+        "description": "Rutschhemmende, tragfähige Glasböden für Innen- und Aussenbereiche."
+      },
+      "facadeGlazing": {
+        "category": "Architektur",
+        "title": "fassadenverglasung.",
+        "description": "Massgefertigte Verglasungen, die Licht, Schutz und eine klare Gebäudeidentität verbinden."
+      },
+      "safetyGlass": {
+        "category": "ESG & VSG",
+        "title": "sicherheitsglas.",
+        "description": "Thermisch vorgespanntes und laminiertes Glas für erhöhte Schlagfestigkeit und Schutz."
+      },
+      "balustrades": {
+        "category": "Aussenraum",
+        "title": "brüstungen & vordächer.",
+        "description": "Transparente Sicherheitselemente für Terrassen, Balkone und Eingangsbereiche."
+      },
+      "outdoorKitchen": {
+        "category": "Outdoor Living",
+        "title": "outdoor kitchen.",
+        "description": "Massgefertigte Glasküchen für Garten, Terrasse und Balkon – robust, hygienisch und individuell."
+      },
+      "curvedArchitecture": {
+        "category": "arcus",
+        "title": "bogenglas für architektur.",
+        "description": "Gebogenes Sicherheitsglas für markante Fassaden und anspruchsvolle Bauformen."
+      }
     },
-    "consultation": { "eyebrow": "Ihr Projekt beginnt hier", "title": "Lassen Sie uns Ihre Idee in Glas übersetzen.", "cta": "Beratungstermin buchen" }
+    "consultation": {
+      "eyebrow": "Ihr Projekt beginnt hier",
+      "title": "Lassen Sie uns Ihre Idee in Glas übersetzen.",
+      "cta": "Beratungstermin buchen"
+    }
   },
   "ManufactoryPage": {
     "hero": {
@@ -349,7 +414,7 @@
   },
   "FaqPage": {
     "meta": {
-      "title": "FAQ – Glas, Spiegel, Duschen & Trennwände | KURTH Glas",
+      "title": "FAQ – Glas, Spiegel, Duschen & Trennwände",
       "description": "Antworten zur KURTH Glas und Spiegel AG: Glasduschen, Ganzglas-Trennwände, Glaswindschutz, Spiegel und Küchenrückwände nach Mass, Sicherheitsglas (ESG/VSG) und Glasverarbeitung in Zuchwil und Faoug."
     },
     "hero": {
@@ -642,6 +707,23 @@
       "title": "Noch eine Frage offen?",
       "description": "Unsere Spezialisten in Zuchwil und Faoug beraten Sie gerne persönlich.",
       "cta": "Beratungstermin buchen"
+    }
+  },
+  "Metadata": {
+    "tagline": "glas trifft design.",
+    "title": "Glaslösungen nach Mass aus der Schweiz",
+    "description": "KURTH Glas und Spiegel AG – Glasverarbeitung und Glaslösungen nach Mass aus Zuchwil und Faoug, Schweiz: Glasduschen, Ganzglas-Trennwände, Spiegel, Küchenrückwände, Sicherheitsglas und Bogenglas.",
+    "interior": {
+      "title": "Glas für Innenräume – Duschen, Trennwände, Spiegel & Küchenrückwände",
+      "description": "Individuelle Glaslösungen für Wohnräume, Arbeitswelten, Hotellerie und Retail: Glasduschen, Ganzglas-Trennwände, schaltbares Glas, Spiegel, Küchenrückwände und Glasböden – gefertigt in unserer Manufaktur in Zuchwil."
+    },
+    "exterior": {
+      "title": "Glas für Aussenbereiche – Fassaden, Geländer & Sicherheitsglas",
+      "description": "Sicheres, widerstandsfähiges Architekturglas für Fassaden, Geländer, Vordächer, Outdoor-Küchen und gebogene Konstruktionen – ESG und VSG nach Mass von KURTH Glas."
+    },
+    "manufactory": {
+      "title": "Manufaktur – Glaszuschnitt, CNC, Wasserstrahl & Vorspannen",
+      "description": "Acht Fertigungsprozesse aus einer Hand: Glaszuschnitt, Kantenbearbeitung, Wasserstrahlschneiden, CNC-Glasbearbeitung, Keramik-Digitaldruck, Vorspannen, Bogenglas und Lackiererei in Zuchwil, Schweiz."
     }
   }
 }
