@@ -3,10 +3,11 @@ import { join } from "node:path"
 import { ImageResponse } from "next/og"
 import { getTranslations } from "next-intl/server"
 import { routing } from "@/i18n/routing"
-import { COMPANY_NAME, SITE_NAME } from "@/lib/site"
+import { SITE_NAME } from "@/lib/site"
 
 // Link preview (WhatsApp, LinkedIn, Slack, iMessage…) for every page in this locale, prerendered per language.
-// Typography only: keeps the PNG small (WhatsApp drops large preview images).
+// Content stays in the centre ~630px: WhatsApp crops the thumbnail to a near-square from the middle.
+// Typography + vector logo only: keeps the PNG small (WhatsApp drops large preview images).
 export const alt = SITE_NAME
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
@@ -20,7 +21,12 @@ export function generateStaticParams() {
 export default async function Image({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: "Metadata" })
-  const font = await readFile(join(process.cwd(), "assets/LeagueSpartan-Bold.ttf"))
+  const [font, iconSvg] = await Promise.all([
+    readFile(join(process.cwd(), "assets/LeagueSpartan-Bold.ttf")),
+    readFile(join(process.cwd(), "app/icon.svg"), "utf8"),
+  ])
+  // Favicon is black-on-white; the dark card needs the white outline version.
+  const logo = iconSvg.replace(/<rect[^>]*\/>/, "").replace(/fill="#[0-9a-fA-F]{6}"/g, 'fill="#ffffff"')
 
   return new ImageResponse(
     (
@@ -30,20 +36,21 @@ export default async function Image({ params }: { params: Promise<{ locale: stri
           height: "100%",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "space-between",
-          padding: "72px 80px",
+          alignItems: "center",
+          justifyContent: "center",
           background: "#0a0a0a",
           color: "#fff",
           fontFamily: "League Spartan",
+          textAlign: "center",
         }}
       >
-        <div style={{ fontSize: 30, letterSpacing: "0.18em", textTransform: "uppercase", color: "rgba(255,255,255,0.55)" }}>
-          {COMPANY_NAME}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={`data:image/svg+xml;base64,${Buffer.from(logo).toString("base64")}`} width={210} height={210} alt="" />
+        <div style={{ marginTop: 44, fontSize: 64, lineHeight: 1, letterSpacing: "-0.03em", maxWidth: 620, textWrap: "balance" }}>
+          {t("tagline")}
         </div>
-        <div style={{ fontSize: 132, lineHeight: 0.9, letterSpacing: "-0.04em", maxWidth: 1000 }}>{t("tagline")}</div>
-        <div style={{ display: "flex", justifyContent: "space-between", fontSize: 30, color: "rgba(255,255,255,0.55)" }}>
-          <span>Zuchwil · Faoug · {COUNTRY[locale]}</span>
-          <span>kurth-glas.ch</span>
+        <div style={{ marginTop: 28, fontSize: 26, letterSpacing: "0.12em", color: "rgba(255,255,255,0.55)" }}>
+          {`Zuchwil · Faoug · ${COUNTRY[locale]}`}
         </div>
       </div>
     ),
