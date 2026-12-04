@@ -7,16 +7,8 @@ import { BOOKING_URL, INSTAGRAM_URL, LINKEDIN_URL, SHOP_URL } from "@/lib/site"
 import { FooterAnimation } from "@/components/section-animations"
 
 const manufacturingKeys = ["glaszuschnitt", "kantenbearbeitung", "wasserstrahlschneiden", "glasbearbeitung", "keramikdigitaldruck", "vorspannanlage", "bogenglas", "lackiererei"]
-const manufacturingHrefs = [
-  "https://www.kurth-glas.ch/glaszuschnitt-2",
-  "https://www.kurth-glas.ch/kopie-von-glaszuschnitt",
-  "https://www.kurth-glas.ch/kopie-von-kantenbearbeitung",
-  "https://www.kurth-glas.ch/kopie-von-wasserstrahlschneiden",
-  "https://www.kurth-glas.ch/kopie-von-glasbearbeitung",
-  "https://www.kurth-glas.ch/kopie-von-keramikdigitaldruck",
-  "https://www.kurth-glas.ch/kopie-von-vorspannanlage",
-  "https://www.kurth-glas.ch/kopie-von-bogenglas",
-]
+// Section ids on the manufactory page (components/manufactory-page.tsx), same order as manufacturingKeys.
+const manufacturingIds = ["glassCutting", "edgeProcessing", "waterjet", "cnc", "ceramicPrint", "tempering", "curvedGlass", "painting"]
 // Home-page anchors are prefixed with "/" so they also work from sub-pages (LocaleLink adds the locale).
 const contactKeys = ["standort", "kontakt", "faq"]
 const contactHrefs = ["/#showrooms", "/#contact", "/faq"]
@@ -84,14 +76,12 @@ export async function Footer() {
             <ul className="grid grid-cols-1 gap-x-8 gap-y-3 sm:grid-cols-2">
               {manufacturingKeys.map((key, index) => (
                 <li key={key}>
-                  <Link
-                    href={manufacturingHrefs[index]}
-                    target="_blank"
-                    rel="noreferrer"
+                  <LocaleLink
+                    href={`/manufatory#${manufacturingIds[index]}`}
                     className={`${fonts.lg} text-white/60 transition-colors duration-300 hover:text-white`}
                   >
                     {t(`serviceLinks.${key}`)}
-                  </Link>
+                  </LocaleLink>
                 </li>
               ))}
             </ul>

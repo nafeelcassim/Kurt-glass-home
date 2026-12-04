@@ -12,6 +12,10 @@ The website is available in German (default), English and French. Every page exi
 - [Manufactory](https://www.kurth-glas.ch/en/manufatory): The eight in-house processes — glass cutting, edge processing, waterjet cutting, CNC glass processing, ceramic digital printing, glass tempering, curved glass, glass painting ([de](https://www.kurth-glas.ch/de/manufatory), [fr](https://www.kurth-glas.ch/fr/manufatory))
 - [FAQ](https://www.kurth-glas.ch/en/faq): Answers about products, glass types, projects, ordering and installation ([de](https://www.kurth-glas.ch/de/faq), [fr](https://www.kurth-glas.ch/fr/faq))
 
+## Online shop
+
+- [KURTH Glas online shop](https://shop.kurth-glas.ch): KURTH's own shop for made-to-measure glass, in German, French and English. Customers enter their dimensions and options and the glass price calculator shows the price in CHF instantly; they can then order online for delivery or pickup. The shop also sells custom printed glass, where customers upload their own image or create a design with AI, preview it in a room or on a photo of their own wall, and KURTH prints it by ceramic digital printing in its own workshop. Made-to-measure mirrors can be ordered there too.
+
 ## Contact
 
 - Zuchwil (head office): Grubenweg 2, 4528 Zuchwil, Switzerland — +41 32 685 55 75 — info@kurth-glas.ch
@@ -20,6 +24,5 @@ The website is available in German (default), English and French. Every page exi
 
 ## Optional
 
-- [Online shop](https://shop.kurth-glas.ch): Configure and order glass online
 - [Instagram](https://www.instagram.com/kurthglas)
 - [LinkedIn](https://www.linkedin.com/company/kurthglas)
