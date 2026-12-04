@@ -5,9 +5,10 @@ import Image from "next/image"
 import gsap from "gsap"
 import { useGSAP } from "@gsap/react"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
-import { ArrowDown, ArrowDownRight, Play } from "lucide-react"
+import { ArrowDown, ArrowDownRight, ArrowUpRight, Play } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { fonts, fontHeading } from "@/lib/fonts"
+import { SHOP_URL } from "@/lib/site"
 
 gsap.registerPlugin(useGSAP, ScrollTrigger)
 
@@ -353,6 +354,19 @@ export function ManufactoryPage() {
                     </li>
                   ))}
                 </ul>
+
+                {/* Printed glass can be designed and ordered in the shop (own image or AI). */}
+                {service.id === "ceramicPrint" && (
+                  <a
+                    href={SHOP_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`service-detail-reveal ${fonts.lg} mt-9 inline-flex items-center gap-3 font-semibold text-white transition-colors duration-300 hover:text-white/65 animated-underline`}
+                  >
+                    {t("items.ceramicPrint.shopCta")}
+                    <ArrowUpRight className="h-4 w-4 shrink-0" />
+                  </a>
+                )}
               </div>
             </div>
           </article>

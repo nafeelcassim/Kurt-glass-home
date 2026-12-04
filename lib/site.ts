@@ -6,7 +6,6 @@ export const COMPANY_NAME = "KURTH Glas und Spiegel AG"
 export const LOGO_URL = "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/logo-W72cJvxeS1BY9zkwZEVHeJ5empcchu.png"
 export const INSTAGRAM_URL = "https://www.instagram.com/kurthglas"
 export const LINKEDIN_URL = "https://www.linkedin.com/company/kurthglas"
-// TODO: replace with the real shop URL.
 export const SHOP_URL = "https://shop.kurth-glas.ch"
 export const BOOKING_URL = "https://outlook.office365.com/owa/calendar/KurthGlasSpiegelAG@kurth-glas.ch/bookings/"
 
