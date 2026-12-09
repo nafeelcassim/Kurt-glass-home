@@ -4,9 +4,7 @@ import { useRef } from "react"
 import gsap from "gsap"
 import { useGSAP } from "@gsap/react"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
-import Link from "next/link"
 import Image from "next/image"
-import { ArrowRight, Play } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { fonts, fontHeading } from "@/lib/fonts"
 
@@ -101,23 +99,6 @@ export function About() {
               <p className={`${fonts["2xl"]} text-muted-foreground`}>
                 {t("description.paragraph2")}
               </p>
-
-              <div className="flex flex-col sm:flex-row gap-4 mt-8">
-                <Link
-                  href="#"
-                  className={`inline-flex items-center gap-3 ${fonts.lg}  text-foreground hover:text-foreground transition-colors duration-300 group animated-underline`}
-                >
-                  {t("cta.ourStory")}
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-2 transition-transform duration-300" />
-                </Link>
-                <Link
-                  href="#"
-                  className={`inline-flex items-center gap-3 ${fonts.lg}  text-muted-foreground hover:text-foreground transition-colors duration-300 group`}
-                >
-                  <Play className="w-4 h-4" />
-                  {t("cta.watchVideos")}
-                </Link>
-              </div>
             </div>
           </div>
 

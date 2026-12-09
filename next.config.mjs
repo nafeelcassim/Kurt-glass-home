@@ -40,6 +40,22 @@ const securityHeaders = [
   { key: 'Cross-Origin-Opener-Policy', value: 'same-origin' },
 ]
 
+const legacyRoutes = {
+  '/glasverkleidung': '/glass-solutions/interior#wallCladding',
+  '/schaltbares-glas': '/glass-solutions/interior#switchableGlass',
+  '/ganzglas-system': '/glass-solutions/interior#allGlassSystems',
+  '/spiegel': '/glass-solutions/interior#mirrors',
+  '/spionspiegel': '/glass-solutions/interior#twoWayMirrors',
+  '/luxar': '/glass-solutions/interior#antiReflectiveGlass',
+  '/bogenglas': '/manufatory#curvedGlass',
+  '/glasboden': '/glass-solutions/interior#glassFloors',
+  '/glas': '/glass-solutions/exterior#facadeGlazing',
+  '/outdoor-kitchen': '/glass-solutions/exterior#outdoorKitchen',
+  '/manufaktur': '/manufatory',
+  '/manufactory': '/manufatory',
+  '/prospekte': '/faq#brochures',
+}
+
 const nextConfig = {
   poweredByHeader: false, // don't advertise the framework
 
@@ -57,6 +73,13 @@ const nextConfig = {
         pathname: '/**',
       },
     ],
+  },
+
+  async redirects() {
+    return Object.entries(legacyRoutes).flatMap(([source, destination]) => [
+      { source, destination: `/de${destination}`, permanent: true },
+      { source: `/:locale(de|en|fr)${source}`, destination: `/:locale${destination}`, permanent: true },
+    ])
   },
 
   async headers() {

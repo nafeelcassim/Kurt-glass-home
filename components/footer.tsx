@@ -163,14 +163,6 @@ export async function Footer() {
           <p className={`${fonts.xs} text-white/30`}>
             {t("legal.copyright", { year: new Date().getFullYear() })}
           </p>
-          <div className="flex gap-6">
-            <Link href="#" className={`${fonts.xs} text-white/30 transition-colors duration-300 hover:text-white`}>
-              {t("legal.privacy")}
-            </Link>
-            <Link href="#" className={`${fonts.xs} text-white/30 transition-colors duration-300 hover:text-white`}>
-              {t("legal.imprint")}
-            </Link>
-          </div>
         </div>
       </div>
     </FooterAnimation>

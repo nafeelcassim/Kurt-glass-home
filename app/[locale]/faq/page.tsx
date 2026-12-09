@@ -8,7 +8,7 @@ import { SmoothScroll } from "@/components/smooth-scroll"
 import { fonts, fontHeading } from "@/lib/fonts"
 import { BOOKING_URL } from "@/lib/site"
 
-type FaqItem = { q: string; a: string; link?: { href: string; label: string } }
+type FaqItem = { id?: string; q: string; a: string; link?: { href: string; label: string } }
 type FaqCategory = { id: string; title: string; items: FaqItem[] }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -72,7 +72,7 @@ export default async function FaqPage({ params }: { params: Promise<{ locale: st
                 <h2 className={`${fontHeading.sm} font-bold`}>{c.title}</h2>
                 <div className="mt-6 border-t border-white/10">
                   {c.items.map((item) => (
-                    <details key={item.q} className="group border-b border-white/10">
+                    <details key={item.q} id={item.id} className="group scroll-mt-28 border-b border-white/10">
                       <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-6 [&::-webkit-details-marker]:hidden">
                         <h3 className={`${fonts.xl} font-semibold text-white`}>{item.q}</h3>
                         <Plus className="mt-1 h-5 w-5 shrink-0 text-white/50 transition-transform duration-300 group-open:rotate-45" />
