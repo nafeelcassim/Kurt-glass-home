@@ -163,6 +163,17 @@ export async function Footer() {
           <p className={`${fonts.xs} text-white/30`}>
             {t("legal.copyright", { year: new Date().getFullYear() })}
           </p>
+          <div className="flex gap-6">
+            {(["privacy", "imprint"] as const).map((item) => (
+              <button
+                key={item}
+                type="button"
+                className={`${fonts.xs} cursor-pointer text-white/30 transition-colors duration-300 hover:text-white focus-visible:text-white focus-visible:outline-2 focus-visible:outline-offset-4 active:text-white/70`}
+              >
+                {t(`legal.${item}`)}
+              </button>
+            ))}
+          </div>
         </div>
       </div>
     </FooterAnimation>
