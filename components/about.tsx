@@ -4,7 +4,6 @@ import { useRef } from "react"
 import gsap from "gsap"
 import { useGSAP } from "@gsap/react"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
-import Link from "next/link"
 import Image from "next/image"
 import { ArrowRight, Play } from "lucide-react"
 import { useTranslations } from "next-intl"
@@ -102,21 +101,21 @@ export function About() {
                 {t("description.paragraph2")}
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-4 mt-8">
-                <Link
-                  href="#"
-                  className={`inline-flex items-center gap-3 ${fonts.lg}  text-foreground hover:text-foreground transition-colors duration-300 group animated-underline`}
+              <div className={`${fonts.lg} mt-8 flex flex-col items-start gap-4 sm:flex-row`}>
+                <button
+                  type="button"
+                  className="group inline-flex cursor-pointer items-center gap-3 text-foreground transition-colors animated-underline focus-visible:outline-2 focus-visible:outline-offset-4"
                 >
                   {t("cta.ourStory")}
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-2 transition-transform duration-300" />
-                </Link>
-                <Link
-                  href="#"
-                  className={`inline-flex items-center gap-3 ${fonts.lg}  text-muted-foreground hover:text-foreground transition-colors duration-300 group`}
+                  <ArrowRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-2 group-focus-visible:translate-x-2 group-active:translate-x-1" />
+                </button>
+                <button
+                  type="button"
+                  className="group inline-flex cursor-pointer items-center gap-3 text-muted-foreground transition-colors hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4"
                 >
-                  <Play className="w-4 h-4" />
+                  <Play aria-hidden="true" className="h-4 w-4 transition-transform group-active:scale-90" />
                   {t("cta.watchVideos")}
-                </Link>
+                </button>
               </div>
             </div>
           </div>

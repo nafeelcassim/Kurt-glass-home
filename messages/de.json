@@ -466,12 +466,9 @@
             "a": "Nach eigenen Angaben ist KURTH das einzige Unternehmen in der Schweiz, das fotorealistischen Glasdruck mit einem eigenen Verfahren zum Biegen von Glas verbindet. Zudem stellt KURTH in Zusammenarbeit mit ENTER als erste Schweizer Firma schaltbares Glas her."
           },
           {
+            "id": "brochures",
             "q": "Gibt es Prospekte und Datenblätter?",
-            "a": "Ja. Die KURTH-Prospekte stehen auf kurth-glas.ch auf Deutsch und Französisch zum Download bereit.",
-            "link": {
-              "href": "https://www.kurth-glas.ch/prospekte",
-              "label": "Prospekte"
-            }
+            "a": "Prospekte und Datenblätter können Sie unter info@kurth-glas.ch anfragen."
           }
         ]
       },

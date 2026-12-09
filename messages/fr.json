@@ -466,12 +466,9 @@
             "a": "Selon ses propres indications, KURTH est la seule entreprise de Suisse à combiner l’impression photoréaliste sur verre et un procédé propre de bombage du verre. En collaboration avec ENTER, KURTH a en outre été la première entreprise suisse à produire du verre commutable."
           },
           {
+            "id": "brochures",
             "q": "Existe-t-il des brochures et des fiches techniques ?",
-            "a": "Oui. Les brochures KURTH peuvent être téléchargées en allemand et en français sur kurth-glas.ch.",
-            "link": {
-              "href": "https://www.kurth-glas.ch/prospekte",
-              "label": "Brochures"
-            }
+            "a": "Vous pouvez demander les brochures et les fiches techniques à info@kurth-glas.ch."
           }
         ]
       },

@@ -466,12 +466,9 @@
             "a": "According to KURTH, it is the only company in Switzerland that combines photo-realistic printing on glass with its own glass-bending process. In cooperation with ENTER, KURTH was also the first Swiss company to produce switchable glass."
           },
           {
+            "id": "brochures",
             "q": "Are brochures and data sheets available?",
-            "a": "Yes. KURTH brochures can be downloaded in German and French on kurth-glas.ch.",
-            "link": {
-              "href": "https://www.kurth-glas.ch/prospekte",
-              "label": "Brochures"
-            }
+            "a": "You can request brochures and data sheets at info@kurth-glas.ch."
           }
         ]
       },
