@@ -5,6 +5,7 @@ import gsap from "gsap"
 import { useGSAP } from "@gsap/react"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import Image from "next/image"
+import { ArrowRight, Play } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { fonts, fontHeading } from "@/lib/fonts"
 
@@ -99,6 +100,23 @@ export function About() {
               <p className={`${fonts["2xl"]} text-muted-foreground`}>
                 {t("description.paragraph2")}
               </p>
+
+              <div className={`${fonts.lg} mt-8 flex flex-col items-start gap-4 sm:flex-row`}>
+                <button
+                  type="button"
+                  className="group inline-flex cursor-pointer items-center gap-3 text-foreground transition-colors animated-underline focus-visible:outline-2 focus-visible:outline-offset-4"
+                >
+                  {t("cta.ourStory")}
+                  <ArrowRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-2 group-focus-visible:translate-x-2 group-active:translate-x-1" />
+                </button>
+                <button
+                  type="button"
+                  className="group inline-flex cursor-pointer items-center gap-3 text-muted-foreground transition-colors hover:text-foreground focus-visible:text-foreground focus-visible:outline-2 focus-visible:outline-offset-4"
+                >
+                  <Play aria-hidden="true" className="h-4 w-4 transition-transform group-active:scale-90" />
+                  {t("cta.watchVideos")}
+                </button>
+              </div>
             </div>
           </div>
 
